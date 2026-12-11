@@ -1,0 +1,2 @@
+# Os CSVs ficam exatamente como foram exportados (fim de linha \r\n), que é o que o criar_banco.sql espera
+*.csv -text
